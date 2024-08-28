@@ -5,3 +5,4 @@ Missing ext-ms-win-oobe-query-l1-1-0.dll lib
 
 Use MinGW 1120 with Qt 6.7 together.
 
+> https://github.com/libcpr/cpr/issues/860
